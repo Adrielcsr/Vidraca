@@ -26,4 +26,4 @@ Precisa do JDK 25. Entre em `fabric-26.3` ou `neoforge-26.3` e rode `./gradlew b
 - `common`: toda a lógica. `Vizinhanca` descobre os vizinhos, `FaceConectada` recorta a face, `ModeloVidro` junta tudo
 - `fabric-26.3` e `neoforge-26.3`: só a ligação com cada loader
 
-Licença MIT. Feito por Mibson, [madi.dev](https://madi.dev).
+Licença MIT. Feito por Madi, [madi.dev](https://madi.dev).
