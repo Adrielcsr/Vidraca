@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "vidraca"
+version = "${version}"
+displayName = "Vidraça"
+authors = "Mibson"
+displayURL = "https://madi.dev"
+description = "Conecta os vidros e painéis iguais: as bordas entre eles somem e sobra só a moldura de fora. Só no cliente."
+
+[[dependencies.vidraca]]
+modId = "neoforge"
+type = "required"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.vidraca]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version},${minecraft_version}.99)"
+ordering = "NONE"
+side = "CLIENT"

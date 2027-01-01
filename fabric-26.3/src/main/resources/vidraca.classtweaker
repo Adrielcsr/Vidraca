@@ -1,0 +1,4 @@
+classTweaker	v1	official
+
+# Ler os pixels da textura do vidro para achar a cor lisa do miolo
+accessible	field	net/minecraft/client/renderer/texture/SpriteContents	byMipLevel	[Lcom/mojang/blaze3d/platform/NativeImage;

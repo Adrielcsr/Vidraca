@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vidraca",
+  "version": "${version}",
+  "name": "Vidraça",
+  "description": "Conecta os vidros e painéis iguais: as bordas entre eles somem e sobra só a moldura de fora. Só no cliente.",
+  "authors": ["Mibson"],
+  "contact": { "homepage": "https://madi.dev" },
+  "license": "MIT",
+  "environment": "client",
+  "accessWidener": "vidraca.classtweaker",
+  "entrypoints": {
+    "client": ["dev.mibson.vidraca.fabric.VidracaFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}
